@@ -133,10 +133,12 @@ https://mod.io/g/drg/m/sandbox-utilities#1897251
 /home/gaming/drg/paks/Damage Overlay Removal.pak
 /home/gaming/drg/paks/DRGLoggerv1.2.pak
 /home/gaming/drg/paks/DwarfCollision.pak
+/home/gaming/drg/paks/Enns_Biome_Schmorpv8.2Toggleable.pak
 /home/gaming/drg/paks/FixDreadnoughtAttackIndicatorNotShowing.pak
 /home/gaming/drg/paks/FixDreadnoughtStompIndicatorNotShowing.pak
 /home/gaming/drg/paks/FixMacteraProjectileTrailNotShowing.pak
 /home/gaming/drg/paks/FixPatrolBotLaserSightNotShowing.pak
+/home/gaming/drg/paks/friendlyfungusgeyser.pak
 /home/gaming/drg/paks/Grabber Tractor.pak
 /home/gaming/drg/paks/HealthNumberFix_P.pak
 /home/gaming/drg/paks/HeavyExtractionCavegenRevert.pak
@@ -147,6 +149,7 @@ https://mod.io/g/drg/m/sandbox-utilities#1897251
 /home/gaming/drg/paks/MiracleEventTools.pak
 /home/gaming/drg/paks/MitBossHealthBar.pak
 /home/gaming/drg/paks/ModularPlayerUI_SaveFix.pak
+/home/gaming/drg/paks/mollydepofix.pak
 /home/gaming/drg/paks/newbiomesv3.2.pak
 /home/gaming/drg/paks/No Cooldown or resupply pods.pak
 /home/gaming/drg/paks/no_bulk_fragments_carve.pak
@@ -183,5 +186,5 @@ https://mod.io/g/drg/m/sandbox-utilities#1897251
 /home/gaming/drg/paks/MEVv5_4.pak
 /home/gaming/drg/paks/DEA_b02.1.pak
 https://mod.io/g/drg/m/elytrasenemiesexpansion#4756710
-/home/gaming/drg/paks/YoMAMAv0.39.pak
+/home/gaming/drg/paks/YoMAMAv0.42.pak
 /home/gaming/drg/paks/custom-difficulty2-update-18.zip
