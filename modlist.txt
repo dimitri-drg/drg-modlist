@@ -144,6 +144,7 @@ https://mod.io/g/drg/m/sandbox-utilities#1897251
 /home/gaming/drg/paks/HeavyExtractionCavegenRevert.pak
 /home/gaming/drg/paks/homing_drone_beep.pak
 /home/gaming/drg/paks/jslink.pak
+/home/gaming/drg/paks/leadburstersnocollision.pak
 /home/gaming/drg/paks/LessBrightStickyFlames.pak
 /home/gaming/drg/paks/MenaceProjFix.pak
 /home/gaming/drg/paks/MiracleEventTools.pak
