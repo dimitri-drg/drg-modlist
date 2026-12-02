@@ -104,6 +104,7 @@ https://mod.io/g/drg/m/twerkboard#4580598
 https://mod.io/g/drg/m/unified-ui#3813360
 https://mod.io/g/drg/m/unique-status-effect-icons-hud-elements#1250251
 https://mod.io/g/drg/m/weapon-heat-crosshair#1634437
+https://mod.io/g/drg/m/na89101#3993892
 https://mod.io/g/drg/m/aichis-beer-selector#2965513
 https://mod.io/g/drg/m/auto-build-sentry#4056516
 https://mod.io/g/drg/m/beer-for-everyone#3435088
