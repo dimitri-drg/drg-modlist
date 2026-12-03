@@ -35,6 +35,7 @@ https://mod.io/g/drg/m/downed-statsdowned-record#3804200
 https://mod.io/g/drg/m/drglib#1034237
 https://mod.io/g/drg/m/drill-engine-health#4227878
 https://mod.io/g/drg/m/electrics-hyper-weapon-skin-pack#5551759
+https://mod.io/g/drg/m/faint#6393896
 https://mod.io/g/drg/m/frozen-impact-particles-fps-fix#2285617
 https://mod.io/g/drg/m/glowing#2168403
 https://mod.io/g/drg/m/goo-puddle-ignition-fix#4447849
@@ -104,7 +105,6 @@ https://mod.io/g/drg/m/twerkboard#4580598
 https://mod.io/g/drg/m/unified-ui#3813360
 https://mod.io/g/drg/m/unique-status-effect-icons-hud-elements#1250251
 https://mod.io/g/drg/m/weapon-heat-crosshair#1634437
-https://mod.io/g/drg/m/na89101#3993892
 https://mod.io/g/drg/m/aichis-beer-selector#2965513
 https://mod.io/g/drg/m/auto-build-sentry#4056516
 https://mod.io/g/drg/m/beer-for-everyone#3435088
@@ -121,11 +121,11 @@ https://mod.io/g/drg/m/sabotage-with-waves#3448765
 https://mod.io/g/drg/m/shoutboard#3447785
 https://mod.io/g/drg/m/spiralling-drillevator#4720819
 https://mod.io/g/drg/m/vanilla-enemy-adjustments#3516786
-https://mod.io/g/drg/m/faint#6393896
 https://mod.io/g/drg/m/sandbox-utilities#1897251
 /home/gaming/drg/paks/BetterShieldBubbleNoWipe.pak
 /home/gaming/drg/paks/BetterTerminal3.pak
 /home/gaming/drg/paks/bulldogcrosshair.pak
+/home/gaming/drg/paks/Caught_English.pak
 /home/gaming/drg/paks/cd1-client.pak
 /home/gaming/drg/paks/CD2FrozenFix_P.pak
 /home/gaming/drg/paks/CheckResup.pak
